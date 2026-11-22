@@ -1,0 +1,12 @@
+\echo HW 01 / Q02 / PostgreSQL
+\echo Full result: 18 rows; preview: first 12 rows
+\echo Full SQL: sql/queries/q02.sql
+SELECT * FROM (
+-- Q02. Сумма стоимости позиций по брендам.
+SELECT p.brand,
+       sum(i.item_list_price_at_sale * i.quantity) AS total_order_value
+FROM hw01.order_items i
+JOIN hw01.products p USING (product_id)
+GROUP BY p.brand
+ORDER BY total_order_value DESC, p.brand
+) AS result LIMIT 12;

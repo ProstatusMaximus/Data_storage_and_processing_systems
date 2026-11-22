@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="507.27559055118115" height="495" preserveAspectRatio="xMinYMin meet" viewBox="0 0 507 495" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="507.27559055118115" height="495"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-495)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="240" width="230" height="245" style="stroke: rgb(66%,70%,75%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="0" y="460" width="230" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,23%,32%); fill-rule: evenodd;"/>
+			<text x="9" y="468" style="font-family: BodyBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,936) scale(1,-1)">customers</text>
+			<text x="8" y="445" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,890) scale(1,-1)">PK customer_id bigint</text>
+			<text x="8" y="433" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,866) scale(1,-1)">first_name text</text>
+			<text x="8" y="421" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,842) scale(1,-1)">last_name text</text>
+			<text x="8" y="409" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,818) scale(1,-1)">gender text</text>
+			<text x="8" y="397" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,794) scale(1,-1)">dob date</text>
+			<text x="8" y="385" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,770) scale(1,-1)">job_title text</text>
+			<text x="8" y="373" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,746) scale(1,-1)">job_industry_category text</text>
+			<text x="8" y="361" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,722) scale(1,-1)">wealth_segment text</text>
+			<text x="8" y="349" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,698) scale(1,-1)">deceased_indicator boolean</text>
+			<text x="8" y="337" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,674) scale(1,-1)">owns_car boolean</text>
+			<text x="8" y="325" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,650) scale(1,-1)">address text</text>
+			<text x="8" y="313" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,626) scale(1,-1)">postcode text</text>
+			<text x="8" y="301" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,602) scale(1,-1)">state text</text>
+			<text x="8" y="289" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,578) scale(1,-1)">country text</text>
+			<text x="8" y="277" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,554) scale(1,-1)">property_valuation numeric(7,2)</text>
+			<rect x="280" y="350" width="227" height="135" style="stroke: rgb(66%,70%,75%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="280" y="460" width="227" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,23%,32%); fill-rule: evenodd;"/>
+			<text x="289" y="468" style="font-family: BodyBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,936) scale(1,-1)">orders</text>
+			<text x="288" y="445" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,890) scale(1,-1)">PK order_id bigint</text>
+			<text x="288" y="433" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,866) scale(1,-1)">FK customer_id bigint</text>
+			<text x="288" y="421" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,842) scale(1,-1)">order_date timestamp</text>
+			<text x="288" y="409" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,818) scale(1,-1)">online_order boolean</text>
+			<text x="288" y="397" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,794) scale(1,-1)">order_status text</text>
+			<rect x="0" y="25" width="230" height="170" style="stroke: rgb(66%,70%,75%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="0" y="170" width="230" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,23%,32%); fill-rule: evenodd;"/>
+			<text x="9" y="178" style="font-family: BodyBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,356) scale(1,-1)">products</text>
+			<text x="8" y="155" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,310) scale(1,-1)">PK product_id bigint</text>
+			<text x="8" y="143" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,286) scale(1,-1)">brand text</text>
+			<text x="8" y="131" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,262) scale(1,-1)">product_line text</text>
+			<text x="8" y="119" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,238) scale(1,-1)">product_class text</text>
+			<text x="8" y="107" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,214) scale(1,-1)">product_size text</text>
+			<text x="8" y="95" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,190) scale(1,-1)">list_price numeric(12,2)</text>
+			<text x="8" y="83" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,166) scale(1,-1)">standard_cost numeric(12,2)</text>
+			<rect x="280" y="25" width="227" height="170" style="stroke: rgb(66%,70%,75%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="280" y="170" width="227" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,23%,32%); fill-rule: evenodd;"/>
+			<text x="289" y="178" style="font-family: BodyBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,356) scale(1,-1)">order_items</text>
+			<text x="288" y="155" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,310) scale(1,-1)">PK order_item_id bigint</text>
+			<text x="288" y="143" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,286) scale(1,-1)">FK order_id bigint</text>
+			<text x="288" y="131" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,262) scale(1,-1)">FK product_id bigint</text>
+			<text x="288" y="119" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,238) scale(1,-1)">quantity integer</text>
+			<text x="288" y="107" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,214) scale(1,-1)">item_list_price_at_sale numeric(12,2)</text>
+			<text x="288" y="95" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,190) scale(1,-1)">item_standard_cost_at_sale</text>
+			<text x="288" y="83" style="font-family: Mono; font-size: 6.9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,166) scale(1,-1)">    numeric(12,2)</text>
+			<path d="M 230,445 L 255,445 Z" style="stroke: rgb(14%,23%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 255,445 L 255,433 Z" style="stroke: rgb(14%,23%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 255,433 L 280,433 Z" style="stroke: rgb(14%,23%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 390,350 L 390,195 Z" style="stroke: rgb(14%,23%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 230,145 L 280,145 Z" style="stroke: rgb(14%,23%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="237" y="455" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,910) scale(1,-1)">1</text>
+			<text x="258" y="420" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,840) scale(1,-1)">0..N</text>
+			<text x="397" y="334" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,668) scale(1,-1)">1</text>
+			<text x="397" y="205" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,410) scale(1,-1)">0..N</text>
+			<text x="237" y="156" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,312) scale(1,-1)">1</text>
+			<text x="249" y="132" style="font-family: Body; font-size: 8px;fill: rgb(14%,23%,32%); stroke:none;" transform="translate(0,264) scale(1,-1)">0..N</text>
+		</g>
+	</g>
+</svg>

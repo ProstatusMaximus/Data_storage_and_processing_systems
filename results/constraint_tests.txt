@@ -1,0 +1,11 @@
+BEGIN
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS primary key: customers
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS primary key: products
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS primary key: orders
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS primary key: order_items
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS foreign key: orders.customer_id
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS foreign key: order_items.order_id
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS foreign key: order_items.product_id
+psql:sql/06_constraint_tests.sql:34: NOTICE:  PASS check quantity > 0
+DO
+ROLLBACK

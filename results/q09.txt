@@ -1,0 +1,10 @@
+ product_class | all_orders | cancelled_orders | cancelled_pct 
+---------------+------------+------------------+---------------
+ entry         |       8302 |             1389 |         16.73
+ high          |       7894 |             1356 |         17.18
+ medium        |       8117 |             1329 |         16.37
+ performance   |       6506 |             1059 |         16.28
+ professional  |       8439 |             1421 |         16.84
+ value         |       6474 |             1060 |         16.37
+(6 rows)
+

@@ -1,0 +1,656 @@
+[
+  {
+    "query": "01",
+    "rows": 5,
+    "columns": [
+      "product_id",
+      "avg_sale_price"
+    ],
+    "preview": [
+      {
+        "product_id": "102",
+        "avg_sale_price": "4785.28"
+      },
+      {
+        "product_id": "208",
+        "avg_sale_price": "4705.48"
+      },
+      {
+        "product_id": "270",
+        "avg_sale_price": "4641.44"
+      },
+      {
+        "product_id": "163",
+        "avg_sale_price": "4456.28"
+      },
+      {
+        "product_id": "76",
+        "avg_sale_price": "4444.52"
+      }
+    ]
+  },
+  {
+    "query": "02",
+    "rows": 18,
+    "columns": [
+      "brand",
+      "total_order_value"
+    ],
+    "preview": [
+      {
+        "brand": "WeareA2B",
+        "total_order_value": "19115387.51"
+      },
+      {
+        "brand": "Solex",
+        "total_order_value": "17001597.27"
+      },
+      {
+        "brand": "Specialized",
+        "total_order_value": "15589706.76"
+      },
+      {
+        "brand": "Merida",
+        "total_order_value": "15415175.91"
+      },
+      {
+        "brand": "Trek Bicycles",
+        "total_order_value": "14778340.33"
+      },
+      {
+        "brand": "Scott",
+        "total_order_value": "14693791.88"
+      },
+      {
+        "brand": "OHM Cycles",
+        "total_order_value": "14602909.95"
+      },
+      {
+        "brand": "Reid",
+        "total_order_value": "14439707.63"
+      },
+      {
+        "brand": "Marin",
+        "total_order_value": "14404885.54"
+      },
+      {
+        "brand": "Norco Bicycles",
+        "total_order_value": "14309138.39"
+      },
+      {
+        "brand": "Bianchi",
+        "total_order_value": "14187712.33"
+      },
+      {
+        "brand": "Orbea",
+        "total_order_value": "13263805.74"
+      }
+    ]
+  },
+  {
+    "query": "03",
+    "rows": 116,
+    "columns": [
+      "year",
+      "month",
+      "order_count"
+    ],
+    "preview": [
+      {
+        "year": "2017",
+        "month": "1",
+        "order_count": "218"
+      },
+      {
+        "year": "2017",
+        "month": "2",
+        "order_count": "187"
+      },
+      {
+        "year": "2017",
+        "month": "3",
+        "order_count": "232"
+      },
+      {
+        "year": "2017",
+        "month": "4",
+        "order_count": "221"
+      },
+      {
+        "year": "2017",
+        "month": "5",
+        "order_count": "215"
+      },
+      {
+        "year": "2017",
+        "month": "6",
+        "order_count": "225"
+      },
+      {
+        "year": "2017",
+        "month": "7",
+        "order_count": "220"
+      },
+      {
+        "year": "2017",
+        "month": "8",
+        "order_count": "207"
+      },
+      {
+        "year": "2017",
+        "month": "9",
+        "order_count": "200"
+      },
+      {
+        "year": "2017",
+        "month": "10",
+        "order_count": "217"
+      },
+      {
+        "year": "2017",
+        "month": "11",
+        "order_count": "221"
+      },
+      {
+        "year": "2017",
+        "month": "12",
+        "order_count": "209"
+      }
+    ]
+  },
+  {
+    "query": "04",
+    "rows": 10,
+    "columns": [
+      "product_id",
+      "product_line",
+      "standard_cost"
+    ],
+    "preview": [
+      {
+        "product_id": "209",
+        "product_line": "BMX",
+        "standard_cost": "2339.31"
+      },
+      {
+        "product_id": "193",
+        "product_line": "Cargo",
+        "standard_cost": "3394.73"
+      },
+      {
+        "product_id": "96",
+        "product_line": "Electric",
+        "standard_cost": "3189.43"
+      },
+      {
+        "product_id": "250",
+        "product_line": "Folding",
+        "standard_cost": "3682.24"
+      },
+      {
+        "product_id": "185",
+        "product_line": "Gravel",
+        "standard_cost": "2784.97"
+      },
+      {
+        "product_id": "298",
+        "product_line": "Mountain",
+        "standard_cost": "2812.02"
+      },
+      {
+        "product_id": "134",
+        "product_line": "Road",
+        "standard_cost": "3362.69"
+      },
+      {
+        "product_id": "177",
+        "product_line": "Standard",
+        "standard_cost": "2646.57"
+      },
+      {
+        "product_id": "101",
+        "product_line": "Touring",
+        "standard_cost": "2049.62"
+      },
+      {
+        "product_id": "102",
+        "product_line": "Urban",
+        "standard_cost": "3169.71"
+      }
+    ]
+  },
+  {
+    "query": "05",
+    "rows": 6,
+    "columns": [
+      "order_status",
+      "order_count",
+      "total_order_value"
+    ],
+    "preview": [
+      {
+        "order_status": "Approved",
+        "order_count": "4114",
+        "total_order_value": "40840554.03"
+      },
+      {
+        "order_status": "Cancelled",
+        "order_count": "4162",
+        "total_order_value": "41886902.51"
+      },
+      {
+        "order_status": "Delivered",
+        "order_count": "4113",
+        "total_order_value": "40254796.60"
+      },
+      {
+        "order_status": "Processing",
+        "order_count": "4283",
+        "total_order_value": "42612082.52"
+      },
+      {
+        "order_status": "Refunded",
+        "order_count": "4181",
+        "total_order_value": "42749707.85"
+      },
+      {
+        "order_status": "Shipped",
+        "order_count": "4147",
+        "total_order_value": "41628232.95"
+      }
+    ]
+  },
+  {
+    "query": "06",
+    "rows": 38,
+    "columns": [
+      "customer_id",
+      "last_name",
+      "first_name"
+    ],
+    "preview": [
+      {
+        "customer_id": "178",
+        "last_name": "Campbell",
+        "first_name": "Mei"
+      },
+      {
+        "customer_id": "188",
+        "last_name": "Garcia",
+        "first_name": "Charlotte"
+      },
+      {
+        "customer_id": "252",
+        "last_name": "Campbell",
+        "first_name": "Max"
+      },
+      {
+        "customer_id": "393",
+        "last_name": "Nelson",
+        "first_name": "Aiden"
+      },
+      {
+        "customer_id": "641",
+        "last_name": "Jones",
+        "first_name": "Isla"
+      },
+      {
+        "customer_id": "737",
+        "last_name": "Nguyen",
+        "first_name": "Finn"
+      },
+      {
+        "customer_id": "841",
+        "last_name": "Carter",
+        "first_name": "Priya"
+      },
+      {
+        "customer_id": "1148",
+        "last_name": "Wright",
+        "first_name": "Priya"
+      },
+      {
+        "customer_id": "1380",
+        "last_name": "Campbell",
+        "first_name": "Zoe"
+      },
+      {
+        "customer_id": "1582",
+        "last_name": "Khan",
+        "first_name": "Leila"
+      },
+      {
+        "customer_id": "1618",
+        "last_name": "Thompson",
+        "first_name": "Olivia"
+      },
+      {
+        "customer_id": "1701",
+        "last_name": "Nelson",
+        "first_name": "Mia"
+      }
+    ]
+  },
+  {
+    "query": "07",
+    "rows": 21,
+    "columns": [
+      "state",
+      "property_valuation",
+      "last_name",
+      "first_name"
+    ],
+    "preview": [
+      {
+        "state": "ACT",
+        "property_valuation": "1.04",
+        "last_name": "White",
+        "first_name": "Ethan"
+      },
+      {
+        "state": "ACT",
+        "property_valuation": "14.99",
+        "last_name": "Martin",
+        "first_name": "William"
+      },
+      {
+        "state": "NSW",
+        "property_valuation": "1.03",
+        "last_name": "Smith",
+        "first_name": "Sophie"
+      },
+      {
+        "state": "NSW",
+        "property_valuation": "14.96",
+        "last_name": "Kim",
+        "first_name": "Aiden"
+      },
+      {
+        "state": "NT",
+        "property_valuation": "1.03",
+        "last_name": "Smith",
+        "first_name": "Mateo"
+      },
+      {
+        "state": "NT",
+        "property_valuation": "1.03",
+        "last_name": "Taylor",
+        "first_name": "Mia"
+      },
+      {
+        "state": "NT",
+        "property_valuation": "14.98",
+        "last_name": "Kim",
+        "first_name": "Aria"
+      },
+      {
+        "state": "QLD",
+        "property_valuation": "1.02",
+        "last_name": "Walker",
+        "first_name": "Ethan"
+      },
+      {
+        "state": "QLD",
+        "property_valuation": "14.96",
+        "last_name": "Smith",
+        "first_name": "William"
+      },
+      {
+        "state": "SA",
+        "property_valuation": "1.01",
+        "last_name": "Smith",
+        "first_name": "Oliver"
+      },
+      {
+        "state": "SA",
+        "property_valuation": "1.01",
+        "last_name": "Campbell",
+        "first_name": "Noah"
+      },
+      {
+        "state": "SA",
+        "property_valuation": "15.00",
+        "last_name": "Carter",
+        "first_name": "Henry"
+      }
+    ]
+  },
+  {
+    "query": "08",
+    "rows": 16,
+    "columns": [
+      "customer_id",
+      "product_line",
+      "order_count"
+    ],
+    "preview": [
+      {
+        "customer_id": "8",
+        "product_line": "Urban",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "213",
+        "product_line": "Urban",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "431",
+        "product_line": "Road",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "692",
+        "product_line": "Electric",
+        "order_count": "2"
+      },
+      {
+        "customer_id": "773",
+        "product_line": "Mountain",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "890",
+        "product_line": "Mountain",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "911",
+        "product_line": "Touring",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "2432",
+        "product_line": "Standard",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "2644",
+        "product_line": "Gravel",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "3175",
+        "product_line": "Gravel",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "3354",
+        "product_line": "Folding",
+        "order_count": "1"
+      },
+      {
+        "customer_id": "3463",
+        "product_line": "Electric",
+        "order_count": "1"
+      }
+    ]
+  },
+  {
+    "query": "09",
+    "rows": 6,
+    "columns": [
+      "product_class",
+      "all_orders",
+      "cancelled_orders",
+      "cancelled_pct"
+    ],
+    "preview": [
+      {
+        "product_class": "entry",
+        "all_orders": "8302",
+        "cancelled_orders": "1389",
+        "cancelled_pct": "16.73"
+      },
+      {
+        "product_class": "high",
+        "all_orders": "7894",
+        "cancelled_orders": "1356",
+        "cancelled_pct": "17.18"
+      },
+      {
+        "product_class": "medium",
+        "all_orders": "8117",
+        "cancelled_orders": "1329",
+        "cancelled_pct": "16.37"
+      },
+      {
+        "product_class": "performance",
+        "all_orders": "6506",
+        "cancelled_orders": "1059",
+        "cancelled_pct": "16.28"
+      },
+      {
+        "product_class": "professional",
+        "all_orders": "8439",
+        "cancelled_orders": "1421",
+        "cancelled_pct": "16.84"
+      },
+      {
+        "product_class": "value",
+        "all_orders": "6474",
+        "cancelled_orders": "1060",
+        "cancelled_pct": "16.37"
+      }
+    ]
+  },
+  {
+    "query": "10",
+    "rows": 3,
+    "columns": [
+      "segment",
+      "customer_count"
+    ],
+    "preview": [
+      {
+        "segment": "High",
+        "customer_count": "75"
+      },
+      {
+        "segment": "Medium",
+        "customer_count": "2692"
+      },
+      {
+        "segment": "Low",
+        "customer_count": "2233"
+      }
+    ]
+  },
+  {
+    "query": "11",
+    "rows": 4784,
+    "columns": [
+      "customer_id",
+      "first_name",
+      "last_name",
+      "job_title",
+      "max_gap_days"
+    ],
+    "preview": [
+      {
+        "customer_id": "1",
+        "first_name": "Aria",
+        "last_name": "Lee",
+        "job_title": "Software Engineer",
+        "max_gap_days": "1077.740012"
+      },
+      {
+        "customer_id": "2",
+        "first_name": "Mei",
+        "last_name": "Green",
+        "job_title": "Small Business Owner",
+        "max_gap_days": "441.599317"
+      },
+      {
+        "customer_id": "3",
+        "first_name": "Chloe",
+        "last_name": "Patel",
+        "job_title": "University Lecturer",
+        "max_gap_days": "978.665961"
+      },
+      {
+        "customer_id": "4",
+        "first_name": "Kai",
+        "last_name": "Hall",
+        "job_title": "Project Manager",
+        "max_gap_days": "853.195347"
+      },
+      {
+        "customer_id": "5",
+        "first_name": "Aiden",
+        "last_name": "Wilson",
+        "job_title": "Customer Success Manager",
+        "max_gap_days": "1487.295845"
+      },
+      {
+        "customer_id": "6",
+        "first_name": "Lucas",
+        "last_name": "Campbell",
+        "job_title": "Software Engineer",
+        "max_gap_days": "1469.127153"
+      },
+      {
+        "customer_id": "7",
+        "first_name": "Ruby",
+        "last_name": "Chen",
+        "job_title": "Civil Engineer",
+        "max_gap_days": "1450.454248"
+      },
+      {
+        "customer_id": "9",
+        "first_name": "Lucas",
+        "last_name": "Nakamura",
+        "job_title": "Data Analyst",
+        "max_gap_days": "1172.229965"
+      },
+      {
+        "customer_id": "10",
+        "first_name": "Grace",
+        "last_name": "Khan",
+        "job_title": "HR Adviser",
+        "max_gap_days": "469.497049"
+      },
+      {
+        "customer_id": "11",
+        "first_name": "Hiro",
+        "last_name": "Singh",
+        "job_title": "Operations Manager",
+        "max_gap_days": "779.018102"
+      },
+      {
+        "customer_id": "12",
+        "first_name": "Ethan",
+        "last_name": "Nguyen",
+        "job_title": "Teacher",
+        "max_gap_days": "799.093935"
+      },
+      {
+        "customer_id": "13",
+        "first_name": "Zoe",
+        "last_name": "Costa",
+        "job_title": "Sales Manager",
+        "max_gap_days": "733.018322"
+      }
+    ]
+  }
+]

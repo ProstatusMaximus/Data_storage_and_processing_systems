@@ -1,0 +1,69 @@
+{
+  "verification": [
+    {
+      "query": "01",
+      "rows_checked": 5,
+      "passed": true
+    },
+    {
+      "query": "02",
+      "rows_checked": 18,
+      "passed": true
+    },
+    {
+      "query": "03",
+      "rows_checked": 116,
+      "passed": true
+    },
+    {
+      "query": "04",
+      "rows_checked": 10,
+      "passed": true
+    },
+    {
+      "query": "05",
+      "rows_checked": 6,
+      "passed": true
+    },
+    {
+      "query": "06",
+      "rows_checked": 38,
+      "passed": true
+    },
+    {
+      "query": "07",
+      "rows_checked": 21,
+      "passed": true
+    },
+    {
+      "query": "08",
+      "rows_checked": 16,
+      "passed": true
+    },
+    {
+      "query": "09",
+      "rows_checked": 6,
+      "passed": true
+    },
+    {
+      "query": "10",
+      "rows_checked": 3,
+      "passed": true
+    },
+    {
+      "query": "11",
+      "rows_checked": 4784,
+      "passed": true
+    }
+  ],
+  "total_order_value": "249972276.46",
+  "orders": 25000,
+  "customers": 5000,
+  "customers_without_orders": 38,
+  "customers_with_one_order": 178,
+  "segments": {
+    "Low": 2233,
+    "Medium": 2692,
+    "High": 75
+  }
+}

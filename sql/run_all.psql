@@ -1,0 +1,12 @@
+\set ON_ERROR_STOP on
+\pset pager off
+\ir 01_create_tables.sql
+-- Запускать psql из корня репозитория: пути CSV относительные.
+\copy hw01_raw.customers(customer_id,first_name,last_name,gender,dob,job_title,job_industry_category,wealth_segment,deceased_indicator,owns_car,address,postcode,state,country,property_valuation) FROM 'customers.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hw01_raw.products(product_id,brand,product_line,product_class,product_size,list_price,standard_cost) FROM 'products.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hw01_raw.orders(order_id,customer_id,order_date,online_order,order_status) FROM 'orders.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hw01_raw.order_items(order_item_id,order_id,product_id,quantity,item_list_price_at_sale,item_standard_cost_at_sale) FROM 'order_items.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\ir 02_profile.sql
+\ir 03_load_and_keys.sql
+\ir 04_validate.sql
+\ir 05_queries.sql

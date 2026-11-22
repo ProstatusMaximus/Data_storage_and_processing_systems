@@ -1,0 +1,25 @@
+ state | property_valuation | last_name | first_name 
+-------+--------------------+-----------+------------
+ ACT   |               1.04 | White     | Ethan
+ ACT   |              14.99 | Martin    | William
+ NSW   |               1.03 | Smith     | Sophie
+ NSW   |              14.96 | Kim       | Aiden
+ NT    |               1.03 | Smith     | Mateo
+ NT    |               1.03 | Taylor    | Mia
+ NT    |              14.98 | Kim       | Aria
+ QLD   |               1.02 | Walker    | Ethan
+ QLD   |              14.96 | Smith     | William
+ SA    |               1.01 | Smith     | Oliver
+ SA    |               1.01 | Campbell  | Noah
+ SA    |              15.00 | Carter    | Henry
+ TAS   |               1.00 | Carter    | Grace
+ TAS   |              14.93 | Green     | Matilda
+ TAS   |              14.93 | Nakamura  | Aria
+ VIC   |               1.00 | Ryan      | Leila
+ VIC   |              15.00 | Kelly     | Leila
+ VIC   |              15.00 | Robinson  | Zoe
+ WA    |               1.01 | Kelly     | Olivia
+ WA    |               1.01 | Harris    | Zoe
+ WA    |              14.99 | Johnson   | Isla
+(21 rows)
+
