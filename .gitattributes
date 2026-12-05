@@ -1,5 +1,5 @@
 *.pdf binary
 *.png binary
 # Сохраняем фактический вывод psql и pg_dump с их форматированием.
-results/*.txt -whitespace
-results/hw01_dump.sql -whitespace
+hw1/results/*.txt -whitespace
+hw1/results/hw01_dump.sql -whitespace

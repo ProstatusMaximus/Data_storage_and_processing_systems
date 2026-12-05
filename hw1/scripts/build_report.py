@@ -157,7 +157,7 @@ def main():
              'схема DBML и протоколы проверок. Их можно извлечь через панель вложений PDF. '
              'Те же файлы находятся в репозитории.', 'small'))
     add(para('Репозиторий Public<br/>https://github.com/ProstatusMaximus/<br/>'
-             'HW1_-Data_storage_and_processing_systems', 'small'))
+             'Data_storage_and_processing_systems/tree/main/hw1', 'small'))
 
     add(PageBreak())
     add(para('Структура базы данных', 'h1'))
@@ -417,7 +417,7 @@ def main():
         ['Публикация', 'Репозиторий Public. Отчет, SQL, CSV, схема и подтверждения включены в состав решения.'],
     ], [140, WIDTH-140]))
     add(para('Как воспроизвести работу', 'h2'))
-    add(para('В новой пустой базе PostgreSQL запустите из корня репозитория:'))
+    add(para('В новой пустой базе PostgreSQL запустите команды из папки hw1:'))
     add(code('createdb hw01\npsql -X -v ON_ERROR_STOP=1 -d hw01 -f sql/run_all.psql'))
     add(para('Если сервер использует другой порт или пользователя, задайте PGHOST, '
              'PGPORT и PGUSER либо соответствующие параметры psql. '
